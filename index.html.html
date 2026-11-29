@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ngoo GEMz — Shop Tặng Skin, Wild Pass &amp; Keys Hextech Tốc Chiến</title>
+
+    <!-- Google Fonts: Be Vietnam Pro (tiếng Việt sắc nét) & Chakra Petch (phong cách Gaming Esports) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Chakra+Petch:wght@600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 CDN cho hệ thống icon sắc nét -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN & Cấu hình bảng màu Dark Gaming Cam - Đen -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: {
+                            950: '#09090b',
+                            900: '#0e0e12',
+                            850: '#121216',
+                            800: '#18181f',
+                            700: '#262632'
+                        },
+                        brand: {
+                            orange: '#f97316',
+                            deep: '#ea580c',
+                            amber: '#fbbf24'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                        gaming: ['"Chakra Petch"', '"Be Vietnam Pro"', 'sans-serif'],
+                        display: ['"Montserrat"', '"Be Vietnam Pro"', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* Tinh chỉnh thanh cuộn đồng bộ chủ đề Dark Gaming */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #09090b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #272734;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f97316;
+        }
+
+        html, body {
+            overflow-x: hidden;
+            background-color: #09090b;
+        }
+
+        /* Hiệu ứng rung chuông & phát sáng ở thanh thông báo đầu trang */
+        @keyframes bell-ring {
+            0%, 100% { transform: rotate(0deg); }
+            10% { transform: rotate(18deg); }
+            20% { transform: rotate(-16deg); }
+            30% { transform: rotate(12deg); }
+            40% { transform: rotate(-10deg); }
+            52% { transform: rotate(0deg); }
+        }
+        .animate-bell-ring {
+            animation: bell-ring 2.6s ease-in-out infinite;
+            transform-origin: top center;
+        }
+
+        /* Hiệu ứng chữ ánh kim màu cam lấp lánh cho banner cảnh báo 14 ngày */
+        @keyframes metallic-shimmer {
+            0% {
+                background-position: 0% 50%;
+                filter: drop-shadow(0 0 8px rgba(249, 115, 22, 0.55));
+            }
+            50% {
+                background-position: 100% 50%;
+                filter: drop-shadow(0 0 18px rgba(251, 191, 36, 0.92));
+            }
+            100% {
+                background-position: 0% 50%;
+                filter: drop-shadow(0 0 8px rgba(249, 115, 22, 0.55));
+            }
+        }
+        .metallic-orange-text {
+            background: linear-gradient(
+                110deg,
+                #c2410c 0%,
+                #f97316 24%,
+                #fef08a 48%,
+                #fb923c 72%,
+                #ea580c 100%
+            );
+            background-size: 240% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: metallic-shimmer 3s linear infinite;
+        }
+
+        /* Hiệu ứng viền cam nhấp nháy nhẹ cho banner cảnh báo 14 ngày */
+        @keyframes border-pulse-orange {
+            0%, 100% {
+                border-color: rgba(249, 115, 22, 0.45);
+                box-shadow: 0 0 22px rgba(249, 115, 22, 0.18);
+            }
+            50% {
+                border-color: rgba(251, 191, 36, 0.9);
+                box-shadow: 0 0 36px rgba(249, 115, 22, 0.42);
+            }
+        }
+        .warning-banner-glow {
+            animation: border-pulse-orange 2.6s ease-in-out infinite;
+        }
+
+        /* Hiệu ứng nổi khối & tỏa sáng khi rê chuột vào các viên đá quý (Hột) 3D SVG */
+        .gem-crystal {
+            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.35s ease;
+        }
+        .gem-legendary {
+            filter: drop-shadow(0 0 12px rgba(249, 115, 22, 0.6));
+        }
+        .group:hover .gem-legendary {
+            transform: translateY(-6px) scale(1.14);
+            filter: drop-shadow(0 0 22px rgba(249, 115, 22, 0.98)) drop-shadow(0 0 38px rgba(251, 191, 36, 0.65));
+        }
+
+        .gem-epic {
+            filter: drop-shadow(0 0 12px rgba(168, 85, 247, 0.6));
+        }
+        .group:hover .gem-epic {
+            transform: translateY(-6px) scale(1.14);
+            filter: drop-shadow(0 0 22px rgba(168, 85, 247, 0.98)) drop-shadow(0 0 38px rgba(216, 180, 254, 0.65));
+        }
+
+        .gem-rare {
+            filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.5));
+        }
+        .group:hover .gem-rare {
+            transform: translateY(-5px) scale(1.12);
+            filter: drop-shadow(0 0 20px rgba(56, 189, 248, 0.9));
+        }
+
+        .gem-classic {
+            filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.5));
+        }
+        .group:hover .gem-classic {
+            transform: translateY(-5px) scale(1.12);
+            filter: drop-shadow(0 0 20px rgba(16, 185, 129, 0.9));
+        }
+
+        /* Hiệu ứng xuất hiện mượt mà cho Modal đặt mua */
+        @keyframes modal-enter {
+            0% { opacity: 0; transform: scale(0.94) translateY(12px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .modal-card-enter {
+            animation: modal-enter 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="bg-dark-950 text-slate-200 font-sans antialiased flex flex-col min-h-screen selection:bg-brand-orange selection:text-white">
+
+    <!-- ==================== 1A. THANH THÔNG BÁO CHUÔNG ĐẦU TRANG ==================== -->
+    <div class="bg-gradient-to-r from-dark-900 via-brand-deep/25 to-dark-900 border-b border-brand-orange/35 px-4 py-2.5">
+        <div class="container mx-auto flex items-center justify-center gap-2.5 text-center text-xs sm:text-sm font-medium text-slate-100">
+            <span class="w-6 h-6 rounded-full bg-brand-orange/25 border border-brand-orange/60 flex items-center justify-center shrink-0 shadow-[0_0_12px_rgba(249,115,22,0.65)]">
+                <i class="fa-solid fa-bell text-brand-amber text-xs animate-bell-ring"></i>
+            </span>
+            <p class="leading-snug">
+                Thông báo từ <strong class="text-brand-orange font-extrabold">ngoo GEMz</strong>: Kết bạn đủ <strong class="text-brand-amber">14 ngày</strong> theo quy định Riot để nhận quà siêu tốc trong <strong class="text-white">5 phút</strong>!
+            </p>
+        </div>
+    </div>
+
+    <!-- ==================== 1B. THANH ĐIỀU HƯỚNG CỐ ĐỊNH (STICKY GLASSMORPHISM NAVBAR) ==================== -->
+    <header class="sticky top-0 z-50 bg-dark-950/85 backdrop-blur-xl border-b border-brand-orange/25 shadow-[0_6px_30px_rgba(0,0,0,0.65)]">
+        <div class="container mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
+            <!-- Thương hiệu ngoo GEMz (tuyệt đối giữ đúng định dạng chữ ngoo GEMz) -->
+            <a href="#trang-chu" class="flex items-center gap-2.5 group shrink-0">
+                <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-orange to-brand-deep flex items-center justify-center text-white shadow-[0_0_16px_rgba(249,115,22,0.5)] group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-gamepad text-lg"></i>
+                </span>
+                <span class="text-xl sm:text-2xl font-display font-black tracking-tight">
+                    <span class="text-white">ngoo</span> <span class="text-brand-orange drop-shadow-[0_0_10px_rgba(249,115,22,0.5)]">GEMz</span>
+                </span>
+            </a>
+
+            <!-- Liên kết điều hướng chính trên Desktop -->
+            <nav class="hidden lg:flex items-center gap-7 font-semibold text-sm xl:text-base">
+                <a href="#trang-chu" class="text-slate-300 hover:text-brand-orange transition-colors">Trang chủ</a>
+                <a href="#bang-gia" class="text-slate-300 hover:text-brand-orange transition-colors">Bảng giá</a>
+                <a href="#huong-dan" class="text-slate-300 hover:text-brand-orange transition-colors">Cách tặng skin</a>
+                <a href="#lien-he" class="text-slate-300 hover:text-brand-orange transition-colors">Liên hệ</a>
+            </nav>
+
+            <!-- Nút hành động nhanh dẫn thẳng Fanpage Facebook & Zalo (không hiển thị SĐT) -->
+            <div class="hidden md:flex items-center gap-2.5 shrink-0">
+                <a href="https://www.facebook.com/ngoogemz" target="_blank" rel="noopener noreferrer"
+                   class="px-3.5 py-2 rounded-xl bg-[#1877F2]/15 hover:bg-[#1877F2] border border-[#1877F2]/50 text-blue-300 hover:text-white font-bold text-xs lg:text-sm transition-all flex items-center gap-2">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <span>Fanpage</span>
+                </a>
+                <a href="https://zalo.me/0934700386" target="_blank" rel="noopener noreferrer"
+                   class="px-4 py-2 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-bold text-xs lg:text-sm transition-all shadow-[0_0_16px_rgba(249,115,22,0.4)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] flex items-center gap-2">
+                    <i class="fa-solid fa-comment-dots"></i>
+                    <span>Liên hệ Zalo</span>
+                </a>
+            </div>
+
+            <!-- Nút Hamburger Menu trên Mobile / Tablet -->
+            <button id="mobileMenuBtn" type="button" aria-label="Mở menu điều hướng"
+                    class="lg:hidden w-11 h-11 rounded-xl bg-dark-800 border border-dark-700 hover:border-brand-orange text-brand-orange flex items-center justify-center text-xl transition-colors cursor-pointer">
+                <i id="mobileMenuIcon" class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Menu thả xuống Responsive trên Mobile -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-dark-850/95 backdrop-blur-xl border-t border-dark-700 px-4 py-4 shadow-2xl">
+            <nav class="flex flex-col gap-1.5 mb-4">
+                <a href="#trang-chu" onclick="closeMobileMenu()" class="px-4 py-3 rounded-xl hover:bg-dark-800 text-slate-200 hover:text-brand-orange font-semibold transition-colors flex items-center gap-3">
+                    <i class="fa-solid fa-house w-5 text-brand-orange"></i> Trang chủ
+                </a>
+                <a href="#bang-gia" onclick="closeMobileMenu()" class="px-4 py-3 rounded-xl hover:bg-dark-800 text-slate-200 hover:text-brand-orange font-semibold transition-colors flex items-center gap-3">
+                    <i class="fa-solid fa-tags w-5 text-brand-orange"></i> Bảng giá
+                </a>
+                <a href="#huong-dan" onclick="closeMobileMenu()" class="px-4 py-3 rounded-xl hover:bg-dark-800 text-slate-200 hover:text-brand-orange font-semibold transition-colors flex items-center gap-3">
+                    <i class="fa-solid fa-book-open w-5 text-brand-orange"></i> Cách tặng skin
+                </a>
+                <a href="#lien-he" onclick="closeMobileMenu()" class="px-4 py-3 rounded-xl hover:bg-dark-800 text-slate-200 hover:text-brand-orange font-semibold transition-colors flex items-center gap-3">
+                    <i class="fa-solid fa-headset w-5 text-brand-orange"></i> Liên hệ
+                </a>
+            </nav>
+            <div class="grid grid-cols-2 gap-2.5 pt-3 border-t border-dark-700">
+                <a href="https://www.facebook.com/ngoogemz" target="_blank" rel="noopener noreferrer"
+                   class="py-3 px-3 rounded-xl bg-[#1877F2] hover:bg-blue-600 text-white font-bold text-sm text-center flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-facebook-f"></i> Fanpage
+                </a>
+                <a href="https://zalo.me/0934700386" target="_blank" rel="noopener noreferrer"
+                   class="py-3 px-3 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep text-white font-bold text-sm text-center flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-comment-dots"></i> Liên hệ Zalo
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+
+        <!-- ==================== 2. PHẦN TRANG CHỦ (HERO SECTION) ==================== -->
+        <section id="trang-chu" class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 bg-dark-950">
+            <!-- Hiệu ứng nền ánh sáng Gaming Cam - Đen -->
+            <div class="absolute inset-0 pointer-events-none z-0">
+                <div class="absolute inset-0 bg-gradient-to-b from-brand-orange/10 via-dark-950 to-dark-950"></div>
+                <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[38rem] h-[22rem] bg-brand-orange/15 rounded-full blur-[125px]"></div>
+                <div class="absolute bottom-12 right-1/4 w-80 h-80 bg-brand-deep/15 rounded-full blur-[120px]"></div>
+            </div>
+
+            <div class="container mx-auto px-4 relative z-10 flex flex-col items-center text-center">
+
+                <!-- Badge cam kết chất lượng -->
+                <div class="inline-flex items-center gap-2 px-4 sm:px-5 py-2 rounded-full bg-dark-800/90 border border-brand-orange/50 text-brand-amber text-xs sm:text-sm font-gaming font-bold tracking-widest mb-7 shadow-[0_0_24px_rgba(249,115,22,0.22)]">
+                    <i class="fa-solid fa-bolt text-brand-orange"></i>
+                    <span>UY TÍN - NHANH CHÓNG - AN TOÀN</span>
+                </div>
+
+                <!-- Tiêu đề chính: Dòng 1 SỞ HỮU to riêng, Dòng 2 SKIN, WILDPASS, KEYS luôn trên 1 dòng duy nhất -->
+                <h1 class="font-display font-black tracking-tight text-white leading-snug mb-6 w-full max-w-5xl">
+                    <span class="block text-5xl sm:text-7xl md:text-8xl tracking-wide drop-shadow-[0_6px_24px_rgba(0,0,0,0.75)]">
+                        SỞ HỮU
+                    </span>
+                    <span class="block mt-3 whitespace-nowrap text-[6.1vw] min-[400px]:text-2xl sm:text-4xl md:text-6xl bg-gradient-to-r from-amber-300 via-brand-orange to-brand-deep bg-clip-text text-transparent drop-shadow-[0_0_22px_rgba(249,115,22,0.5)] pb-1">
+                        SKIN, WILDPASS, KEYS
+                    </span>
+                </h1>
+
+                <!-- Mô tả ngắn giới thiệu dịch vụ tại ngoo GEMz -->
+                <p class="text-slate-400 text-sm sm:text-base md:text-lg max-w-2xl mx-auto mb-9 leading-relaxed px-2">
+                    Dịch vụ tặng quà <span class="text-slate-200 font-semibold">Liên Minh Huyền Thoại: Tốc Chiến</span> uy tín hàng đầu tại
+                    <strong class="text-brand-orange font-bold">ngoo GEMz</strong> — Bảng giá niêm yết
+                    <strong class="text-brand-amber font-semibold">RÕ RÀNG </strong>, không can thiệp tài khoản, xử lý siêu tốc.
+                </p>
+
+                <!-- 2 Nút CTA chính: Xếp dọc trên Mobile, nằm ngang trên Desktop -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md sm:max-w-none mb-14">
+                    <a href="#bang-gia"
+                       class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-bold text-base sm:text-lg transition-all duration-300 hover:-translate-y-1 shadow-[0_0_26px_rgba(249,115,22,0.48)] flex items-center justify-center gap-2.5">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Tham khảo ngay</span>
+                    </a>
+                    <a href="#huong-dan"
+                       class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-dark-850/90 hover:bg-brand-orange/15 border-2 border-brand-orange text-brand-orange hover:text-white font-bold text-base sm:text-lg transition-all duration-300 hover:-translate-y-1 shadow-[0_0_18px_rgba(249,115,22,0.2)] flex items-center justify-center gap-2.5">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>CÁCH TẶNG SKIN</span>
+                    </a>
+                </div>
+
+                <!-- KHỐI MARKETING TẠO NIỀM TIN (GLASSMORPHISM TRUST BOX) -->
+                <div class="w-full max-w-4xl mx-auto text-left">
+                    <div class="relative rounded-3xl bg-dark-850/75 backdrop-blur-xl border border-brand-orange/50 shadow-[0_0_42px_rgba(249,115,22,0.16)] hover:border-brand-orange/85 transition-all duration-500 p-6 sm:p-8 md:p-10 overflow-hidden group">
+                        <!-- Quầng sáng trang trí 2 góc -->
+                        <div class="absolute -top-16 -right-16 w-48 h-48 bg-brand-orange/20 rounded-full blur-3xl pointer-events-none"></div>
+                        <div class="absolute -bottom-16 -left-16 w-48 h-48 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+                        <!-- Tiêu đề cảnh báo có icon nhấp nháy -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 text-center mb-5 relative z-10">
+                            <span class="w-11 h-11 rounded-2xl bg-brand-orange/20 border border-brand-orange/50 flex items-center justify-center shrink-0 shadow-[0_0_18px_rgba(249,115,22,0.35)]">
+                                <i class="fa-solid fa-shield-halved text-brand-amber text-xl animate-pulse"></i>
+                            </span>
+                            <h2 class="text-xl sm:text-2xl md:text-3xl font-display font-extrabold text-brand-amber tracking-tight">
+                                Vui lòng đọc dòng này trước khi INBOX
+                            </h2>
+                        </div>
+
+                        <!-- Tâm thư in nghiêng của ngoo GEMz -->
+                        <p class="relative z-10 text-slate-200/95 text-sm sm:text-base md:text-lg italic text-center leading-relaxed max-w-3xl mx-auto mb-7 px-1 sm:px-4">
+                            “Hiện tại <strong class="text-white not-italic font-bold">ngoo GEMz</strong> đã cố gắng tinh chỉnh sao cho <strong class="text-brand-amber font-semibold">“Phù Hợp”</strong> nhất. Post niêm yết sẽ là lâu dài và mang tới sự an toàn cho Bạn. Ai nào không vừa mắt, không rẻ hơn có thể lướt. Thanks”
+                        </p>
+
+                        <!-- Sub-banner nổi bật cam kết biên lai -->
+                        <div class="relative z-10 py-3.5 px-4 mb-8 rounded-2xl bg-gradient-to-r from-transparent via-brand-orange/20 to-transparent border-y border-brand-orange/45 text-center">
+                            <p class="text-brand-orange font-gaming font-bold text-base sm:text-lg md:text-xl tracking-wide drop-shadow-[0_0_14px_rgba(249,115,22,0.65)]">
+                                - Tất Cả WILDCORES có Biên Lai Rõ Ràng -
+                            </p>
+                        </div>
+
+                        <!-- Tiêu đề phần 4 KHÔNG - 1 CÓ -->
+                        <div class="relative z-10">
+                            <h3 class="text-white font-bold text-lg sm:text-xl mb-5 flex items-center gap-2.5 border-l-4 border-brand-orange pl-3.5">
+                                <i class="fa-solid fa-crown text-brand-amber"></i>
+                                <span>Đặc Cách Trải Nghiệm:</span>
+                            </h3>
+
+                            <!-- Lưới 4 KHÔNG - 1 CÓ -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4">
+                                <!-- KHÔNG 1 -->
+                                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-dark-950/85 border border-red-500/25 hover:border-red-500/60 transition-colors">
+                                    <div class="w-10 h-10 rounded-xl bg-red-500/15 border border-red-500/35 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-circle-xmark text-red-400 text-lg"></i>
+                                    </div>
+                                    <p class="text-slate-200 text-sm sm:text-base font-medium leading-snug">
+                                        <span class="text-red-400 font-extrabold">KHÔNG</span> thay đổi list
+                                        <span class="block text-xs sm:text-sm text-slate-400 font-normal mt-0.5">(mãi mãi khi UPDATE mới)</span>
+                                    </p>
+                                </div>
+
+                                <!-- KHÔNG 2 -->
+                                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-dark-950/85 border border-red-500/25 hover:border-red-500/60 transition-colors">
+                                    <div class="w-10 h-10 rounded-xl bg-red-500/15 border border-red-500/35 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-stopwatch text-red-400 text-lg"></i>
+                                    </div>
+                                    <p class="text-slate-200 text-sm sm:text-base font-medium leading-snug">
+                                        <span class="text-red-400 font-extrabold">KHÔNG</span> chậm quá 5 phút
+                                    </p>
+                                </div>
+
+                                <!-- KHÔNG 3 -->
+                                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-dark-950/85 border border-red-500/25 hover:border-red-500/60 transition-colors">
+                                    <div class="w-10 h-10 rounded-xl bg-red-500/15 border border-red-500/35 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-user-lock text-red-400 text-lg"></i>
+                                    </div>
+                                    <p class="text-slate-200 text-sm sm:text-base font-medium leading-snug">
+                                        <span class="text-red-400 font-extrabold">KHÔNG</span> can thiệp sử dụng TK của bạn
+                                    </p>
+                                </div>
+
+                                <!-- KHÔNG 4 -->
+                                <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-dark-950/85 border border-red-500/25 hover:border-red-500/60 transition-colors">
+                                    <div class="w-10 h-10 rounded-xl bg-red-500/15 border border-red-500/35 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-ban text-red-400 text-lg"></i>
+                                    </div>
+                                    <p class="text-slate-200 text-sm sm:text-base font-medium leading-snug">
+                                        <span class="text-red-400 font-extrabold">KHÔNG</span> với hàng trôi nổi, KBH,…
+                                    </p>
+                                </div>
+
+                                <!-- 1 CÓ nổi bật toàn chiều ngang với ánh sáng cam + dấu tích xanh verified -->
+                                <div class="md:col-span-2 flex items-center justify-center sm:justify-start gap-4 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-brand-orange/25 via-emerald-500/15 to-brand-orange/15 border border-brand-orange/75 shadow-[0_0_28px_rgba(249,115,22,0.26)] hover:shadow-[0_0_38px_rgba(249,115,22,0.42)] transition-all mt-1">
+                                    <div class="w-12 h-12 rounded-xl bg-emerald-500/20 border border-emerald-400/60 flex items-center justify-center shrink-0 shadow-[0_0_16px_rgba(16,185,129,0.5)]">
+                                        <i class="fa-solid fa-circle-check text-emerald-400 text-2xl"></i>
+                                    </div>
+                                    <p class="text-white text-base sm:text-lg md:text-xl font-extrabold tracking-wide flex items-center gap-2">
+                                        <span class="text-brand-amber drop-shadow-[0_0_10px_rgba(251,191,36,0.9)]">CÓ</span>
+                                        <span>Biên Lai rõ ràng</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== 3. DANH MỤC SẢN PHẨM & BẢNG GIÁ (#bang-gia) ==================== -->
+        <section id="bang-gia" class="py-16 sm:py-20 bg-dark-850/80 border-t border-dark-700/80 relative z-10">
+            <div class="container mx-auto px-4">
+
+                <!-- Tiêu đề khu vực Bảng Giá -->
+                <div class="text-center mb-14">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-brand-orange/15 border border-brand-orange/45 text-brand-orange text-xs sm:text-sm font-gaming font-bold tracking-widest mb-3">
+                        BẢNG GIÁ NIÊM YẾT
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-display font-black text-white">
+                        SẢN PHẨM TẠI <span class="text-brand-orange">ngoo GEMz</span>
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-3 max-w-xl mx-auto">
+                        Chọn gói bạn muốn và nhấn <strong class="text-slate-200">MUA NGAY</strong> để kết nối trực tiếp với Fanpage Facebook hoặc Zalo của shop.
+                    </p>
+                </div>
+
+                <!-- ===== DANH MỤC 1: TRANG PHỤC (SKINS) — 4 CỘT TRÊN DESKTOP ===== -->
+                <div class="mb-16">
+                    <div class="flex items-center gap-3 mb-7 pb-3.5 border-b border-dark-700">
+                        <div class="w-10 h-10 rounded-xl bg-brand-orange/15 border border-brand-orange/40 flex items-center justify-center text-brand-orange">
+                            <i class="fa-solid fa-shirt text-lg"></i>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-gaming font-bold text-white tracking-tight">
+                            TRANG PHỤC <span class="text-brand-orange">(SKINS)</span>
+                        </h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                        <!-- 1. Skin 1.325 WC | 175 cá | HOT | Hột bậc Cam 3D SVG -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.24)] flex flex-col text-center group">
+                            <span class="absolute top-0 right-0 bg-gradient-to-r from-red-600 to-brand-orange text-white text-xs font-extrabold px-3.5 py-1.5 rounded-bl-xl shadow-[0_0_18px_rgba(239,68,68,0.85)] animate-pulse z-10 tracking-wider">
+                                HOT
+                            </span>
+                            <div class="w-20 h-20 mx-auto mt-2 mb-4 rounded-2xl bg-gradient-to-b from-orange-500/20 to-dark-950 border border-orange-500/40 flex items-center justify-center">
+                                <!-- Biểu tượng 3D Hột bậc Cam (Legendary) -->
+                                <div class="gem-crystal gem-legendary">
+                                    <svg viewBox="0 0 64 64" class="w-12 h-12" aria-label="Hột bậc Cam Legendary">
+                                        <defs>
+                                            <linearGradient id="legGradMain" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#fef08a"/>
+                                                <stop offset="35%" stop-color="#f97316"/>
+                                                <stop offset="75%" stop-color="#ea580c"/>
+                                                <stop offset="100%" stop-color="#9a3412"/>
+                                            </linearGradient>
+                                            <linearGradient id="legGradTop" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" stop-color="#fffbeb"/>
+                                                <stop offset="100%" stop-color="#fb923c"/>
+                                            </linearGradient>
+                                            <linearGradient id="legGradSide" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#f59e0b"/>
+                                                <stop offset="100%" stop-color="#7c2d12"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <polygon points="32,3 57,22 48,58 16,58 7,22" fill="#431407" stroke="#fb923c" stroke-width="2"/>
+                                        <polygon points="32,7 53,23 45,54 19,54 11,23" fill="url(#legGradMain)"/>
+                                        <polygon points="32,7 44,22 32,27 20,22" fill="url(#legGradTop)" opacity="0.95"/>
+                                        <polygon points="11,23 20,22 25,44 19,54" fill="#fb923c" opacity="0.8"/>
+                                        <polygon points="53,23 44,22 39,44 45,54" fill="url(#legGradSide)" opacity="0.92"/>
+                                        <polygon points="32,16 42,24 38,44 26,44 22,24" fill="#ffedd5" opacity="0.35"/>
+                                        <path d="M24 14 L26 19 L31 21 L26 23 L24 28 L22 23 L17 21 L22 19 Z" fill="#ffffff" opacity="0.95"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Skin 1.325 WC
+                            </h4>
+                            <p class="text-xs text-amber-400/90 font-semibold mb-4">Hột bậc Cam • Huyền Thoại</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    175 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Skin 1.325 WC', '175 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 2. Skin 990 WC | 135 cá | HOT | Hột bậc Tím 3D SVG -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-purple-500 transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(168,85,247,0.24)] flex flex-col text-center group">
+                            <span class="absolute top-0 right-0 bg-gradient-to-r from-red-600 to-brand-orange text-white text-xs font-extrabold px-3.5 py-1.5 rounded-bl-xl shadow-[0_0_18px_rgba(239,68,68,0.85)] animate-pulse z-10 tracking-wider">
+                                HOT
+                            </span>
+                            <div class="w-20 h-20 mx-auto mt-2 mb-4 rounded-2xl bg-gradient-to-b from-purple-500/20 to-dark-950 border border-purple-500/40 flex items-center justify-center">
+                                <!-- Biểu tượng 3D Hột bậc Tím (Epic) -->
+                                <div class="gem-crystal gem-epic">
+                                    <svg viewBox="0 0 64 64" class="w-12 h-12" aria-label="Hột bậc Tím Epic">
+                                        <defs>
+                                            <linearGradient id="epicGradMain" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#f5d0fe"/>
+                                                <stop offset="35%" stop-color="#a855f7"/>
+                                                <stop offset="75%" stop-color="#7e22ce"/>
+                                                <stop offset="100%" stop-color="#3b0764"/>
+                                            </linearGradient>
+                                            <linearGradient id="epicGradTop" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" stop-color="#ffffff"/>
+                                                <stop offset="100%" stop-color="#d8b4fe"/>
+                                            </linearGradient>
+                                            <linearGradient id="epicGradSide" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#9333ea"/>
+                                                <stop offset="100%" stop-color="#2e1065"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <polygon points="32,5 56,24 32,60 8,24" fill="#2e1065" stroke="#c084fc" stroke-width="2"/>
+                                        <polygon points="32,9 52,25 32,56 12,25" fill="url(#epicGradMain)"/>
+                                        <polygon points="32,9 44,24 32,30 20,24" fill="url(#epicGradTop)" opacity="0.95"/>
+                                        <polygon points="12,25 20,24 32,56" fill="#c084fc" opacity="0.72"/>
+                                        <polygon points="52,25 44,24 32,56" fill="url(#epicGradSide)" opacity="0.92"/>
+                                        <polygon points="32,19 41,25 32,46 23,25" fill="#fae8ff" opacity="0.35"/>
+                                        <path d="M24 16 L26 20 L30 22 L26 24 L24 28 L22 24 L18 22 L22 20 Z" fill="#ffffff" opacity="0.95"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-purple-400 transition-colors mb-1">
+                                Skin 990 WC
+                            </h4>
+                            <p class="text-xs text-purple-300/90 font-semibold mb-4">Hột bậc Tím • Sử Thi</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    135 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Skin 990 WC', '135 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 3. Skin 725 WC | 110 cá | Hột bậc Xanh (Rare) 3D SVG -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-sky-400/80 transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(56,189,248,0.2)] flex flex-col text-center group">
+                            <div class="w-20 h-20 mx-auto mt-2 mb-4 rounded-2xl bg-gradient-to-b from-sky-500/15 to-dark-950 border border-sky-500/35 flex items-center justify-center">
+                                <!-- Biểu tượng 3D Hột bậc Xanh (Rare) -->
+                                <div class="gem-crystal gem-rare">
+                                    <svg viewBox="0 0 64 64" class="w-12 h-12" aria-label="Hột bậc Xanh Rare">
+                                        <defs>
+                                            <linearGradient id="rareGradMain" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#e0f2fe"/>
+                                                <stop offset="40%" stop-color="#38bdf8"/>
+                                                <stop offset="80%" stop-color="#0284c7"/>
+                                                <stop offset="100%" stop-color="#0c4a6e"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <polygon points="32,6 54,28 32,58 10,28" fill="#082f49" stroke="#7dd3fc" stroke-width="2"/>
+                                        <polygon points="32,10 50,28 32,54 14,28" fill="url(#rareGradMain)"/>
+                                        <polygon points="32,10 42,27 32,33 22,27" fill="#f0f9ff" opacity="0.88"/>
+                                        <polygon points="50,28 42,27 32,54" fill="#0369a1" opacity="0.85"/>
+                                        <path d="M25 18 L27 22 L31 23 L27 25 L25 28 L23 25 L19 23 L23 22 Z" fill="#ffffff" opacity="0.9"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-sky-400 transition-colors mb-1">
+                                Skin 725 WC
+                            </h4>
+                            <p class="text-xs text-sky-300/90 font-semibold mb-4">Trang phục bậc Hiếm</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    110 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Skin 725 WC', '110 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 4. Skin 525 WC | 90 cá | Hột Ngọc Lục Bảo (Standard) 3D SVG -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-emerald-400/80 transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(16,185,129,0.2)] flex flex-col text-center group">
+                            <div class="w-20 h-20 mx-auto mt-2 mb-4 rounded-2xl bg-gradient-to-b from-emerald-500/15 to-dark-950 border border-emerald-500/35 flex items-center justify-center">
+                                <!-- Biểu tượng 3D Hột Ngọc Lục Bảo (Standard) -->
+                                <div class="gem-crystal gem-classic">
+                                    <svg viewBox="0 0 64 64" class="w-12 h-12" aria-label="Hột Ngọc Lục Bảo Standard">
+                                        <defs>
+                                            <linearGradient id="classicGradMain" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#d1fae5"/>
+                                                <stop offset="40%" stop-color="#34d399"/>
+                                                <stop offset="80%" stop-color="#059669"/>
+                                                <stop offset="100%" stop-color="#064e3b"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <polygon points="32,7 52,20 52,44 32,57 12,44 12,20" fill="#022c22" stroke="#6ee7b7" stroke-width="2"/>
+                                        <polygon points="32,11 48,22 48,42 32,53 16,42 16,22" fill="url(#classicGradMain)"/>
+                                        <polygon points="32,11 43,23 32,31 21,23" fill="#ecfdf5" opacity="0.85"/>
+                                        <polygon points="48,22 43,23 43,41 48,42 32,53" fill="#047857" opacity="0.82"/>
+                                        <path d="M25 18 L27 21 L30 22 L27 24 L25 27 L23 24 L20 22 L23 21 Z" fill="#ffffff" opacity="0.9"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-emerald-400 transition-colors mb-1">
+                                Skin 525 WC
+                            </h4>
+                            <p class="text-xs text-emerald-300/90 font-semibold mb-4">Trang phục Tiêu Chuẩn</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    90 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Skin 525 WC', '90 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                    </div>
+                </div>
+
+                <!-- ===== DANH MỤC 2: WILD PASS LỚN — 3 CỘT TRÊN DESKTOP ===== -->
+                <div class="mb-16">
+                    <div class="flex items-center gap-3 mb-7 pb-3.5 border-b border-dark-700">
+                        <div class="w-10 h-10 rounded-xl bg-brand-orange/15 border border-brand-orange/40 flex items-center justify-center text-brand-orange">
+                            <i class="fa-solid fa-crown text-lg"></i>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-gaming font-bold text-white tracking-tight">
+                            WILD PASS LỚN
+                        </h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+
+                        <!-- 5. Wild Pass Lớn - Promax | 185 cá -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-brand-orange/50 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.24)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-brand-orange/15 border border-brand-orange/45 flex items-center justify-center">
+                                <i class="fa-solid fa-bolt text-2xl text-brand-amber group-hover:scale-110 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl sm:text-2xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Wild Pass Lớn - Promax
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Mở khóa tối đa toàn bộ đặc quyền</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    185 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Wild Pass Lớn - Promax', '185 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 6. Wild Pass Lớn - VIP | 135 cá -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.2)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-dark-900 border border-dark-700 group-hover:border-brand-orange/50 flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-award text-2xl text-brand-orange group-hover:scale-110 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl sm:text-2xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Wild Pass Lớn - VIP
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Gói nâng cao tặng kèm cấp độ</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    135 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Wild Pass Lớn - VIP', '135 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 7. Wild Pass Lớn - Thường | 75 cá -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.2)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-dark-900 border border-dark-700 group-hover:border-brand-orange/50 flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-ticket text-2xl text-slate-300 group-hover:text-brand-orange transition-colors"></i>
+                            </div>
+                            <h4 class="text-xl sm:text-2xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Wild Pass Lớn - Thường
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Mở khóa mốc thưởng tiêu chuẩn</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    75 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Wild Pass Lớn - Thường', '75 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                    </div>
+                </div>
+
+                <!-- ===== DANH MỤC 3: WILD PASS NHỎ — CĂN LỀ GIỮA ĐỐI XỨNG (max-w-3xl mx-auto) ===== -->
+                <div class="mb-16">
+                    <div class="flex items-center justify-center gap-3 mb-7 pb-3.5 border-b border-dark-700">
+                        <div class="w-10 h-10 rounded-xl bg-brand-orange/15 border border-brand-orange/40 flex items-center justify-center text-brand-orange">
+                            <i class="fa-solid fa-ticket-simple text-lg"></i>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-gaming font-bold text-white tracking-tight">
+                            WILD PASS NHỎ
+                        </h3>
+                    </div>
+
+                    <div class="max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                        <!-- 8. Wild Pass Nhỏ - VIP | 90 cá | HOT -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.24)] flex flex-col text-center group">
+                            <span class="absolute top-0 right-0 bg-gradient-to-r from-red-600 to-brand-orange text-white text-xs font-extrabold px-3.5 py-1.5 rounded-bl-xl shadow-[0_0_18px_rgba(239,68,68,0.85)] animate-pulse z-10 tracking-wider">
+                                HOT
+                            </span>
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-brand-orange/15 border border-brand-orange/45 flex items-center justify-center">
+                                <i class="fa-solid fa-medal text-2xl text-brand-amber group-hover:scale-110 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl sm:text-2xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Wild Pass Nhỏ - VIP
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Gói Wild Pass Nhỏ ưu đãi cao</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    90 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Wild Pass Nhỏ - VIP', '90 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 9. Wild Pass Nhỏ - Thường | 70 cá -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.2)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-dark-900 border border-dark-700 group-hover:border-brand-orange/50 flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-scroll text-2xl text-slate-300 group-hover:text-brand-orange transition-colors"></i>
+                            </div>
+                            <h4 class="text-xl sm:text-2xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Wild Pass Nhỏ - Thường
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Gói Wild Pass Nhỏ tiêu chuẩn</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    70 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Wild Pass Nhỏ - Thường', '70 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                    </div>
+                </div>
+
+                <!-- ===== DANH MỤC 4: CHÌA KHÓA HEXTECH (KEYS HEXTECH) — 4 CỘT TRÊN DESKTOP ===== -->
+                <div class="mb-16">
+                    <div class="flex items-center gap-3 mb-7 pb-3.5 border-b border-dark-700">
+                        <div class="w-10 h-10 rounded-xl bg-brand-orange/15 border border-brand-orange/40 flex items-center justify-center text-brand-orange">
+                            <i class="fa-solid fa-key text-lg"></i>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-gaming font-bold text-white tracking-tight">
+                            CHÌA KHÓA HEXTECH <span class="text-brand-orange">(KEYS HEXTECH)</span>
+                        </h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                        <!-- 10. 50 Chìa Hextech | 115 cá -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.2)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-dark-900 border border-dark-700 group-hover:border-brand-orange/50 flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-key text-2xl text-amber-400 group-hover:rotate-12 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                50 Chìa Hextech
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Mở rương Hextech tiện lợi</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    115 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('50 Chìa Hextech', '115 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 11. 100 Chìa Hextech | 215 cá | HOT -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.24)] flex flex-col text-center group">
+                            <span class="absolute top-0 right-0 bg-gradient-to-r from-red-600 to-brand-orange text-white text-xs font-extrabold px-3.5 py-1.5 rounded-bl-xl shadow-[0_0_18px_rgba(239,68,68,0.85)] animate-pulse z-10 tracking-wider">
+                                HOT
+                            </span>
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-brand-orange/15 border border-brand-orange/45 flex items-center justify-center">
+                                <i class="fa-solid fa-key text-2xl text-brand-amber group-hover:rotate-12 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                100 Chìa Hextech
+                            </h4>
+                            <p class="text-xs text-amber-400/90 font-semibold mb-5">Gói được chọn nhiều nhất</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    215 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('100 Chìa Hextech', '215 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 12. 200 Chìa Hextech | 415 cá -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.2)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-dark-900 border border-dark-700 group-hover:border-brand-orange/50 flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-key text-2xl text-orange-400 group-hover:rotate-12 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                200 Chìa Hextech
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Tiết kiệm cho anh em săn rương</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    415 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('200 Chìa Hextech', '415 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 13. 500 Chìa Hextech | 995 cá -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-brand-orange/45 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.24)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-brand-orange/15 border border-brand-orange/45 flex items-center justify-center">
+                                <i class="fa-solid fa-vault text-2xl text-brand-amber group-hover:scale-110 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                500 Chìa Hextech
+                            </h4>
+                            <p class="text-xs text-amber-400/90 font-semibold mb-5">Combo siêu hời tối đa</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    995 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('500 Chìa Hextech', '995 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                    </div>
+                </div>
+
+                <!-- ===== DANH MỤC 5: CÁC VẬT PHẨM KHÁC — 4 CỘT TRÊN DESKTOP ===== -->
+                <div>
+                    <div class="flex items-center gap-3 mb-7 pb-3.5 border-b border-dark-700">
+                        <div class="w-10 h-10 rounded-xl bg-brand-orange/15 border border-brand-orange/40 flex items-center justify-center text-brand-orange">
+                            <i class="fa-solid fa-box-open text-lg"></i>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-gaming font-bold text-white tracking-tight">
+                            CÁC VẬT PHẨM KHÁC
+                        </h3>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                        <!-- 14. Skin thức tỉnh 1100 WC | 160 cá | HOT | Icon ngôi sao phát sáng -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.24)] flex flex-col text-center group">
+                            <span class="absolute top-0 right-0 bg-gradient-to-r from-red-600 to-brand-orange text-white text-xs font-extrabold px-3.5 py-1.5 rounded-bl-xl shadow-[0_0_18px_rgba(239,68,68,0.85)] animate-pulse z-10 tracking-wider">
+                                HOT
+                            </span>
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-amber-500/15 border border-amber-400/50 flex items-center justify-center shadow-[0_0_18px_rgba(251,191,36,0.2)]">
+                                <i class="fa-solid fa-star text-2xl text-brand-amber drop-shadow-[0_0_12px_rgba(251,191,36,0.9)] group-hover:scale-115 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Skin thức tỉnh 1100 WC
+                            </h4>
+                            <p class="text-xs text-amber-300/90 font-semibold mb-5">Trang phục thức tỉnh đặc biệt</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    160 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Skin thức tỉnh 1100 WC', '160 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 15. Khung skin | 60 cá | Icon khung viền -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.2)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-dark-900 border border-dark-700 group-hover:border-brand-orange/50 flex items-center justify-center transition-colors">
+                                <i class="fa-regular fa-square-full text-2xl text-brand-orange group-hover:scale-110 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Khung skin
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Viền khung tải trận nổi bật</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    60 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Khung skin', '60 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 16. Tư thế xịn | 70 cá | Icon tư thế bậc cao -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.2)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-dark-900 border border-dark-700 group-hover:border-brand-orange/50 flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-person-rays text-2xl text-brand-amber group-hover:scale-110 transition-transform"></i>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Tư thế xịn
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Tư thế tướng bậc cao nổi bật</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    70 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Tư thế xịn', '70 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                        <!-- 17. Tư thế cùi | 40 cá | Icon tư thế cơ bản -->
+                        <article class="relative overflow-hidden bg-dark-800/90 backdrop-blur-md rounded-2xl p-6 border border-dark-700 hover:border-brand-orange transition-all duration-300 hover:-translate-y-2 shadow-xl hover:shadow-[0_14px_34px_rgba(249,115,22,0.2)] flex flex-col text-center group">
+                            <div class="w-16 h-16 mx-auto mt-1 mb-4 rounded-2xl bg-dark-900 border border-dark-700 group-hover:border-brand-orange/50 flex items-center justify-center transition-colors">
+                                <i class="fa-solid fa-person text-2xl text-slate-300 group-hover:text-brand-orange group-hover:scale-110 transition-all"></i>
+                            </div>
+                            <h4 class="text-xl font-display font-extrabold text-white group-hover:text-brand-orange transition-colors mb-1">
+                                Tư thế cùi
+                            </h4>
+                            <p class="text-xs text-slate-400 mb-5">Tư thế tướng cơ bản</p>
+                            <div class="my-auto pb-5">
+                                <span class="text-3xl font-extrabold text-brand-orange drop-shadow-[0_0_12px_rgba(249,115,22,0.45)]">
+                                    40 cá 🐟
+                                </span>
+                            </div>
+                            <button type="button" onclick="openOrderModal('Tư thế cùi', '40 cá 🐟')"
+                                    class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-extrabold text-sm tracking-wide transition-all duration-200 shadow-[0_0_16px_rgba(249,115,22,0.38)] hover:shadow-[0_0_24px_rgba(249,115,22,0.7)] active:scale-[0.98] flex items-center justify-center gap-2 cursor-pointer">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>MUA NGAY</span>
+                            </button>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== 4. HƯỚNG DẪN TẶNG SKIN & DANH SÁCH 10 RIOT ID (#huong-dan) ==================== -->
+        <section id="huong-dan" class="py-16 sm:py-20 bg-dark-950 border-t border-dark-700 relative z-10">
+            <div class="container mx-auto px-4 max-w-5xl">
+
+                <!-- Tiêu đề mục hướng dẫn -->
+                <div class="text-center mb-10">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-orange/15 border border-brand-orange/45 text-brand-orange text-xs sm:text-sm font-gaming font-bold tracking-widest mb-3">
+                        <i class="fa-solid fa-book-open"></i> HƯỚNG DẪN TẶNG QUÀ
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-display font-black text-white mb-4">
+                        CÁCH TẶNG SKIN TẠI <span class="text-brand-orange">ngoo GEMz</span>
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+                        Chỉ cần kết bạn đúng quy định của <strong class="text-white">Riot Games</strong> — tuyệt đối không cần cung cấp tài khoản hay mật khẩu của bạn.
+                    </p>
+                </div>
+
+                <!-- 3 Bước hướng dẫn trực quan -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+                    <div class="p-5 rounded-2xl bg-dark-850 border border-dark-700 hover:border-brand-orange/50 transition-colors">
+                        <div class="w-10 h-10 rounded-xl bg-brand-orange/20 border border-brand-orange/50 text-brand-orange font-gaming font-bold text-lg flex items-center justify-center mb-3">
+                            01
+                        </div>
+                        <h3 class="text-white font-bold text-base mb-1.5">Kết bạn đủ 10 ID</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Sao chép và gửi lời mời kết bạn tới danh sách 10 Riot ID bên dưới của <strong class="text-slate-200">ngoo GEMz</strong>.
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-dark-850 border border-dark-700 hover:border-brand-orange/50 transition-colors">
+                        <div class="w-10 h-10 rounded-xl bg-brand-orange/20 border border-brand-orange/50 text-brand-orange font-gaming font-bold text-lg flex items-center justify-center mb-3">
+                            02
+                        </div>
+                        <h3 class="text-white font-bold text-base mb-1.5">Chờ đủ 14 ngày</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Theo luật tặng quà Riot Games, cần kết bạn đủ <strong class="text-brand-amber">14 ngày</strong> ở lần đầu để mở tính năng nhận quà.
+                        </p>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-dark-850 border border-dark-700 hover:border-brand-orange/50 transition-colors">
+                        <div class="w-10 h-10 rounded-xl bg-brand-orange/20 border border-brand-orange/50 text-brand-orange font-gaming font-bold text-lg flex items-center justify-center mb-3">
+                            03
+                        </div>
+                        <h3 class="text-white font-bold text-base mb-1.5">Inbox nhận quà 5 phút</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Sau khi đủ ngày, nhắn Fanpage Facebook hoặc Zalo để <strong class="text-brand-orange">ngoo GEMz</strong> gửi quà siêu tốc trong 5 phút!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Banner cảnh báo ánh kim màu cam chuyển động -->
+                <div class="mb-9 p-5 sm:p-6 rounded-2xl bg-dark-850/95 border-2 warning-banner-glow text-center relative overflow-hidden">
+                    <div class="flex items-center justify-center gap-2.5 mb-2">
+                        <i class="fa-solid fa-triangle-exclamation text-brand-amber text-lg animate-pulse"></i>
+                        <span class="text-xs font-gaming font-bold tracking-widest text-amber-300">LƯU Ý QUAN TRỌNG TỪ RIOT GAMES</span>
+                        <i class="fa-solid fa-triangle-exclamation text-brand-amber text-lg animate-pulse"></i>
+                    </div>
+                    <p class="text-base sm:text-xl md:text-2xl font-display font-extrabold tracking-wide metallic-orange-text leading-snug">
+                        HÃY KẾT BẠN SỚM ĐỂ ĐỦ 14 NGÀY THEO QUY ĐỊNH RIOT — KHÔNG CẦN ĐƯA TÀI KHOẢN / MẬT KHẨU!
+                    </p>
+                </div>
+
+                <!-- Khối danh sách chính xác 10 Riot ID (ngoogemz101#0000 -> ngoogemz110#0000) -->
+                <div class="bg-dark-850/90 backdrop-blur-md rounded-3xl p-4 sm:p-7 border border-dark-700 shadow-2xl mb-8">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 pb-4 border-b border-dark-700">
+                        <div>
+                            <h3 class="text-lg sm:text-xl font-bold text-white flex items-center gap-2.5">
+                                <i class="fa-solid fa-user-plus text-brand-orange"></i>
+                                <span>Danh sách 10 Riot ID của <span class="text-brand-orange">ngoo GEMz</span></span>
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                                Nhấn nút <strong class="text-slate-200">Copy</strong> ở từng ID để sao chép nhanh vào game
+                            </p>
+                        </div>
+                        <button type="button" id="copyAllIdsBtn" onclick="copyAllRiotIds(this)"
+                                class="self-start sm:self-auto px-4 py-2.5 rounded-xl bg-brand-orange/15 hover:bg-brand-orange border border-brand-orange/60 text-brand-orange hover:text-white text-xs sm:text-sm font-bold transition-all flex items-center gap-2 cursor-pointer shrink-0">
+                            <i class="fa-regular fa-clone"></i>
+                            <span>Copy tất cả 10 ID</span>
+                        </button>
+                    </div>
+
+                    <!-- Lưới 2 cột cân đối trên Mobile & 2 cột sắc nét trên Desktop (5 hàng x 2 cột) -->
+                    <div id="riotIdGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3.5">
+                        <!-- Render tự động 10 Riot ID bằng JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Nhắc nhở sau khi gửi kết bạn -->
+                <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-dark-850 via-dark-800 to-brand-orange/15 border border-dark-700 hover:border-brand-orange/60 transition-colors flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-amber/15 border border-brand-amber/40 flex items-center justify-center shrink-0 shadow-[0_0_16px_rgba(251,191,36,0.25)]">
+                        <i class="fa-solid fa-bell text-brand-amber text-xl animate-bell-ring"></i>
+                    </div>
+                    <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+                        Sau khi gửi lời mời kết bạn đủ <strong class="text-white">10 ID</strong> trên, hãy nhắn tin ngay cho
+                        <strong class="text-brand-orange font-extrabold">ngoo GEMz</strong>
+                        qua Fanpage Facebook hoặc Zalo để shop duyệt kết bạn và tính ngày chờ cho bạn nhé!
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== 5. KHU VỰC LIÊN HỆ TRỰC TIẾP (#lien-he) ==================== -->
+        <section id="lien-he" class="py-16 bg-dark-850/75 border-t border-dark-700 relative z-10">
+            <div class="container mx-auto px-4 max-w-3xl">
+                <div class="relative rounded-3xl bg-gradient-to-b from-dark-800 to-dark-950 border border-brand-orange/45 shadow-[0_0_40px_rgba(249,115,22,0.16)] p-7 sm:p-10 text-center overflow-hidden">
+                    <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-64 h-40 bg-brand-orange/20 rounded-full blur-3xl pointer-events-none"></div>
+
+                    <div class="relative z-10">
+                        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-orange/15 border border-brand-orange/40 text-brand-orange text-xs sm:text-sm font-gaming font-bold tracking-widest mb-4">
+                            <i class="fa-solid fa-headset"></i> HỖ TRỢ SIÊU TỐC TRONG 5 PHÚT
+                        </span>
+                        <h2 class="text-2xl sm:text-4xl font-display font-black text-white mb-3">
+                            LIÊN HỆ <span class="text-brand-orange">ngoo GEMz</span>
+                        </h2>
+                        <p class="text-slate-400 text-sm sm:text-base max-w-lg mx-auto mb-8 leading-relaxed">
+                            Cần tư vấn bảng giá, duyệt kết bạn 14 ngày hoặc chốt đơn tặng quà ngay? Bấm trực tiếp vào một trong hai kênh chính thức bên dưới:
+                        </p>
+
+                        <!-- 2 Nút chuyển hướng trực tiếp Fanpage Facebook & Zalo (TUYỆT ĐỐI KHÔNG HIỂN THỊ SĐT) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <a href="https://www.facebook.com/ngoogemz" target="_blank" rel="noopener noreferrer"
+                               class="py-4 px-6 rounded-2xl bg-[#1877F2] hover:bg-blue-600 text-white font-bold text-base transition-all duration-300 hover:-translate-y-1 shadow-[0_0_24px_rgba(24,119,242,0.42)] flex items-center justify-center gap-3">
+                                <i class="fa-brands fa-facebook-f text-xl"></i>
+                                <span>Fanpage Facebook</span>
+                            </a>
+
+                            <a href="https://zalo.me/0934700386" target="_blank" rel="noopener noreferrer"
+                               class="py-4 px-6 rounded-2xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-bold text-base transition-all duration-300 hover:-translate-y-1 shadow-[0_0_24px_rgba(249,115,22,0.45)] flex items-center justify-center gap-3">
+                                <i class="fa-solid fa-comment-dots text-xl"></i>
+                                <span>Nhắn tin qua Zalo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== CHÂN TRANG (FOOTER) ==================== -->
+    <footer class="bg-[#050507] border-t border-brand-orange/25 py-10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-7 border-b border-dark-800">
+                <!-- Thương hiệu ngoo GEMz chuẩn chữ -->
+                <a href="#trang-chu" class="flex items-center gap-2.5">
+                    <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-orange to-brand-deep flex items-center justify-center text-white shadow-[0_0_14px_rgba(249,115,22,0.45)]">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </span>
+                    <span class="text-2xl font-display font-black tracking-tight">
+                        <span class="text-white">ngoo</span> <span class="text-brand-orange">GEMz</span>
+                    </span>
+                </a>
+
+                <!-- Liên kết nhanh -->
+                <nav class="flex flex-wrap items-center justify-center gap-5 sm:gap-7 text-sm font-semibold text-slate-400">
+                    <a href="#trang-chu" class="hover:text-brand-orange transition-colors">Trang chủ</a>
+                    <a href="#bang-gia" class="hover:text-brand-orange transition-colors">Bảng giá</a>
+                    <a href="#huong-dan" class="hover:text-brand-orange transition-colors">Cách tặng skin</a>
+                    <a href="#lien-he" class="hover:text-brand-orange transition-colors">Liên hệ</a>
+                </nav>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-slate-500 text-center sm:text-left">
+                <p>&copy; 2026 <strong class="text-slate-300 font-semibold">ngoo GEMz</strong>. All rights reserved.</p>
+                <p>Dịch vụ tặng quà League of Legends: Wild Rift — Tất cả Wild Cores có biên lai rõ ràng.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 6. MODAL "MUA NGAY" (CHỈ CHUYỂN HƯỚNG FANPAGE & ZALO, KHÔNG SĐT) ==================== -->
+    <div id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle"
+         class="hidden fixed inset-0 z-[90] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div id="orderModalCard"
+             class="modal-card-enter relative w-full max-w-lg rounded-3xl bg-dark-850/95 backdrop-blur-xl border border-brand-orange/65 shadow-[0_0_48px_rgba(249,115,22,0.32)] p-6 sm:p-7 overflow-hidden">
+            <!-- Quầng sáng trang trí góc modal -->
+            <div class="absolute -top-16 -right-16 w-40 h-40 bg-brand-orange/20 rounded-full blur-3xl pointer-events-none"></div>
+
+            <!-- Nút đóng Modal (X) -->
+            <button id="closeOrderModalBtn" type="button" aria-label="Đóng cửa sổ đặt mua"
+                    class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-dark-800 hover:bg-red-500/20 border border-dark-700 hover:border-red-500/60 text-slate-400 hover:text-red-400 flex items-center justify-center transition-colors cursor-pointer z-10">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Tiêu đề Modal -->
+            <div class="flex items-center gap-3 mb-5 pr-8 relative z-10">
+                <span class="w-11 h-11 rounded-2xl bg-brand-orange/20 border border-brand-orange/50 flex items-center justify-center text-brand-orange shrink-0 shadow-[0_0_16px_rgba(249,115,22,0.35)]">
+                    <i class="fa-solid fa-bag-shopping text-lg"></i>
+                </span>
+                <div>
+                    <h3 id="orderModalTitle" class="text-xl font-display font-extrabold text-white leading-tight">
+                        Chốt Đơn Nhanh
+                    </h3>
+                    <p class="text-xs text-slate-400 mt-0.5">
+                        Đặt mua trực tiếp tại <strong class="text-brand-orange">ngoo GEMz</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Hiển thị chính xác tên & giá sản phẩm khách vừa chọn -->
+            <div class="relative z-10 mb-4 p-4 rounded-2xl bg-dark-950/90 border border-brand-orange/45 flex items-center justify-between gap-3 flex-wrap">
+                <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-400">
+                    <i class="fa-solid fa-tag text-brand-amber"></i>
+                    <span>Gói đã chọn:</span>
+                </div>
+                <div class="text-sm sm:text-base font-extrabold">
+                    <span id="modalProductName" class="text-white">Skin 1.325 WC</span>
+                    <span class="text-slate-500 mx-1.5">&mdash;</span>
+                    <span id="modalProductPrice" class="text-brand-orange">175 cá 🐟</span>
+                </div>
+            </div>
+
+            <!-- Note hướng dẫn khách liên hệ trực tiếp Fanpage hoặc Zalo -->
+            <div class="relative z-10 mb-6 p-4 rounded-2xl bg-brand-orange/10 border border-brand-orange/35 text-slate-200 text-sm leading-relaxed flex items-start gap-3">
+                <i class="fa-solid fa-circle-info text-brand-amber text-lg mt-0.5 shrink-0"></i>
+                <p>
+                    Vui lòng liên hệ trực tiếp Fanpage Facebook hoặc Zalo của
+                    <strong class="text-brand-orange font-bold">ngoo GEMz</strong>
+                    để chốt đơn và nhận quà nhanh trong <strong class="text-white">5 phút</strong>!
+                </p>
+            </div>
+
+            <!-- 2 Nút chuyển hướng trực tiếp lớn & nổi bật (KHÔNG HIỂN THỊ SĐT) -->
+            <div class="relative z-10 flex flex-col gap-3 mb-5">
+                <a href="https://www.facebook.com/ngoogemz" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-3.5 px-5 rounded-2xl bg-[#1877F2] hover:bg-blue-600 text-white font-bold text-sm sm:text-base transition-all shadow-[0_0_20px_rgba(24,119,242,0.42)] hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+                    <i class="fa-brands fa-facebook-f text-lg"></i>
+                    <span>Nhắn tin Fanpage Facebook</span>
+                </a>
+
+                <a href="https://zalo.me/0934700386" target="_blank" rel="noopener noreferrer"
+                   class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-brand-orange to-brand-deep hover:from-orange-500 hover:to-amber-500 text-white font-bold text-sm sm:text-base transition-all shadow-[0_0_20px_rgba(249,115,22,0.45)] hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-comment-dots text-lg"></i>
+                    <span>Chuyển sang Zalo</span>
+                </a>
+            </div>
+
+            <!-- Liên kết phụ xem nhanh quy định kết bạn 14 ngày -->
+            <div class="relative z-10 pt-4 border-t border-dark-700 text-center">
+                <button type="button" onclick="goToGuideFromModal()"
+                        class="text-xs sm:text-sm text-slate-400 hover:text-brand-amber transition-colors inline-flex items-center gap-2 cursor-pointer font-medium">
+                    <i class="fa-solid fa-clock text-brand-orange"></i>
+                    <span class="underline decoration-brand-orange/70 underline-offset-4">Xem quy định kết bạn 14 ngày</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 7. THÔNG BÁO NỔI (TOAST NOTIFICATION) ==================== -->
+    <div id="copyToast" role="status" aria-live="polite"
+         class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[110] px-5 py-3 rounded-2xl bg-dark-800 border border-brand-orange/80 text-white shadow-[0_12px_34px_rgba(249,115,22,0.38)] flex items-center gap-3 opacity-0 pointer-events-none translate-y-4 transition-all duration-300 max-w-[92vw]">
+        <span class="w-7 h-7 rounded-full bg-emerald-500/20 border border-emerald-400/50 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-check text-emerald-400 text-sm"></i>
+        </span>
+        <span id="copyToastText" class="text-xs sm:text-sm font-semibold truncate">Đã sao chép!</span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT XỬ LÝ TƯƠNG TÁC ==================== -->
+    <script>
+        /**
+         * Danh sách chính xác 10 Riot ID từ ngoogemz101#0000 đến ngoogemz110#0000
+         */
+        const RIOT_IDS = [
+            'ngoogemz101#0000',
+            'ngoogemz102#0000',
+            'ngoogemz103#0000',
+            'ngoogemz104#0000',
+            'ngoogemz105#0000',
+            'ngoogemz106#0000',
+            'ngoogemz107#0000',
+            'ngoogemz108#0000',
+            'ngoogemz109#0000',
+            'ngoogemz110#0000'
+        ];
+
+        let toastTimer = null;
+
+        /**
+         * Hiển thị thông báo Toast góc dưới giữa màn hình
+         */
+        function showToast(message) {
+            const toast = document.getElementById('copyToast');
+            const toastText = document.getElementById('copyToastText');
+            if (!toast || !toastText) return;
+
+            toastText.textContent = message;
+            toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+            }, 2300);
+        }
+
+        /**
+         * Sao chép văn bản vào clipboard tương thích tốt trong iframe và trình duyệt di động
+         */
+        function copyToClipboard(text) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.setAttribute('readonly', '');
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                textarea.style.left = '-9999px';
+                textarea.style.top = '0';
+                document.body.appendChild(textarea);
+                textarea.focus();
+                textarea.select();
+                textarea.setSelectionRange(0, 99999);
+                const ok = document.execCommand('copy');
+                document.body.removeChild(textarea);
+                return ok;
+            } catch (error) {
+                console.error('Không thể sao chép vào clipboard:', error);
+                return false;
+            }
+        }
+
+        /**
+         * Sao chép từng Riot ID kèm đổi trạng thái checkmark trực quan trên nút
+         */
+        function copySingleRiotId(riotId, buttonEl) {
+            const success = copyToClipboard(riotId);
+            if (!success) return;
+
+            showToast(`Đã sao chép ${riotId}!`);
+
+            if (!buttonEl) return;
+            buttonEl.innerHTML = '<i class="fa-solid fa-check"></i><span>Đã Copy</span>';
+            buttonEl.classList.add('!bg-emerald-600', '!text-white', '!border-emerald-500');
+
+            clearTimeout(buttonEl._resetTimer);
+            buttonEl._resetTimer = setTimeout(() => {
+                buttonEl.innerHTML = '<i class="fa-regular fa-copy"></i><span>Copy</span>';
+                buttonEl.classList.remove('!bg-emerald-600', '!text-white', '!border-emerald-500');
+            }, 2000);
+        }
+
+        /**
+         * Sao chép toàn bộ danh sách 10 Riot ID cùng lúc
+         */
+        function copyAllRiotIds(buttonEl) {
+            const allText = RIOT_IDS.join('\n');
+            const success = copyToClipboard(allText);
+            if (!success) return;
+
+            showToast('Đã sao chép toàn bộ 10 Riot ID của ngoo GEMz!');
+
+            if (!buttonEl) return;
+            buttonEl.innerHTML = '<i class="fa-solid fa-check"></i><span>Đã Copy 10 ID</span>';
+            buttonEl.classList.add('!bg-emerald-600', '!text-white', '!border-emerald-500');
+
+            clearTimeout(buttonEl._resetTimer);
+            buttonEl._resetTimer = setTimeout(() => {
+                buttonEl.innerHTML = '<i class="fa-regular fa-clone"></i><span>Copy tất cả 10 ID</span>';
+                buttonEl.classList.remove('!bg-emerald-600', '!text-white', '!border-emerald-500');
+            }, 2200);
+        }
+
+        /**
+         * Render lưới 10 Riot ID cân đối trên cả Mobile (2 cột) và Desktop (2 cột)
+         */
+        function renderRiotIds() {
+            const grid = document.getElementById('riotIdGrid');
+            if (!grid) return;
+
+            grid.innerHTML = '';
+            RIOT_IDS.forEach((riotId, index) => {
+                const card = document.createElement('div');
+                card.className = 'flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 p-3 sm:p-3.5 rounded-2xl bg-dark-950/90 border border-dark-700 hover:border-brand-orange/70 transition-all';
+
+                const leftWrap = document.createElement('div');
+                leftWrap.className = 'flex items-center gap-2 sm:gap-3 min-w-0';
+
+                const numBadge = document.createElement('span');
+                numBadge.className = 'w-6 h-6 sm:w-7 sm:h-7 rounded-lg bg-brand-orange/15 border border-brand-orange/40 text-brand-orange text-[11px] sm:text-xs font-extrabold flex items-center justify-center shrink-0';
+                numBadge.textContent = String(index + 1);
+
+                const idText = document.createElement('span');
+                idText.className = 'font-mono font-semibold text-[11px] min-[400px]:text-xs sm:text-base text-slate-100 truncate select-all';
+                idText.textContent = riotId;
+
+                leftWrap.appendChild(numBadge);
+                leftWrap.appendChild(idText);
+
+                const copyBtn = document.createElement('button');
+                copyBtn.type = 'button';
+                copyBtn.className = 'w-full sm:w-auto shrink-0 px-3 py-2 rounded-xl bg-dark-800 hover:bg-brand-orange text-slate-200 hover:text-white border border-dark-700 hover:border-brand-orange text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer';
+                copyBtn.innerHTML = '<i class="fa-regular fa-copy"></i><span>Copy</span>';
+                copyBtn.addEventListener('click', () => copySingleRiotId(riotId, copyBtn));
+
+                card.appendChild(leftWrap);
+                card.appendChild(copyBtn);
+                grid.appendChild(card);
+            });
+        }
+
+        /**
+         * Mở Modal MUA NGAY kèm đúng tên và giá của gói sản phẩm được chọn
+         */
+        function openOrderModal(productName, productPrice) {
+            const modal = document.getElementById('orderModal');
+            const nameEl = document.getElementById('modalProductName');
+            const priceEl = document.getElementById('modalProductPrice');
+            if (!modal || !nameEl || !priceEl) return;
+
+            nameEl.textContent = productName;
+            priceEl.textContent = productPrice;
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        /**
+         * Đóng Modal MUA NGAY
+         */
+        function closeOrderModal() {
+            const modal = document.getElementById('orderModal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        /**
+         * Đóng Modal và cuộn mượt tới mục Cách Tặng Skin (#huong-dan)
+         */
+        function goToGuideFromModal() {
+            closeOrderModal();
+            const guideEl = document.getElementById('huong-dan');
+            if (guideEl) {
+                guideEl.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        /**
+         * Đóng menu di động khi người dùng chọn mục điều hướng
+         */
+        function closeMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('mobileMenuIcon');
+            if (menu && !menu.classList.contains('hidden')) {
+                menu.classList.add('hidden');
+                if (icon) {
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                }
+            }
+        }
+
+        /**
+         * Gắn các sự kiện tương tác cho menu mobile và modal
+         */
+        function initEvents() {
+            const menuBtn = document.getElementById('mobileMenuBtn');
+            const menu = document.getElementById('mobileMenu');
+            const menuIcon = document.getElementById('mobileMenuIcon');
+
+            if (menuBtn && menu) {
+                menuBtn.addEventListener('click', () => {
+                    const isHidden = menu.classList.toggle('hidden');
+                    if (menuIcon) {
+                        menuIcon.classList.toggle('fa-bars', isHidden);
+                        menuIcon.classList.toggle('fa-xmark', !isHidden);
+                    }
+                });
+            }
+
+            const orderModal = document.getElementById('orderModal');
+            const closeBtn = document.getElementById('closeOrderModalBtn');
+
+            if (closeBtn) {
+                closeBtn.addEventListener('click', closeOrderModal);
+            }
+            if (orderModal) {
+                orderModal.addEventListener('click', (event) => {
+                    if (event.target === orderModal) {
+                        closeOrderModal();
+                    }
+                });
+            }
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape') {
+                    closeOrderModal();
+                }
+            });
+        }
+
+        // Khởi tạo giao diện khi DOM sẵn sàng
+        document.addEventListener('DOMContentLoaded', () => {
+            renderRiotIds();
+            initEvents();
+        });
+    </script>
+</body>
+</html>
